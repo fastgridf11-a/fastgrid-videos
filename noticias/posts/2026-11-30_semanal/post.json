@@ -1,0 +1,16 @@
+{
+  "tipo": "semanal",
+  "pasta": "noticias/posts/2026-11-30_semanal",
+  "periodo": "23 a 29 de novembro",
+  "gancho": "Russell largou na pole e liderava no Catar… até um pedaço de outro carro travar no assoalho",
+  "noticias": [
+    {"categoria": "F1", "titulo": "Antonelli vence no Catar após azar de Russell", "resumo": "George Russell largou na pole, mas detritos presos no assoalho da Mercedes atrasaram sua segunda parada. Kimi Antonelli assumiu a ponta e venceu por 31s. Piastri completou o pódio. É a 10ª vitória do campeão em 2026.", "fonte": "Formula1.com / Sky Sports"},
+    {"categoria": "MotoGP", "titulo": "Márquez se despede com pódio em Valência", "resumo": "Na última corrida da carreira, o octacampeão Marc Márquez terminou em 2º, atrás de Raúl Fernández, da Trackhouse Aprilia. Pedro Acosta foi o 3º.", "fonte": "Crash.net / MCNews"},
+    {"categoria": "F1", "titulo": "Verstappen garante o vice-campeonato com uma etapa de sobra", "resumo": "O 4º lugar em Lusail deixou Max Verstappen com 316 pontos, 34 à frente de Russell. Como só restam 25 em jogo em Abu Dhabi, o holandês já tem o vice atrás de Antonelli.", "fonte": "Grande Prêmio / RaceFans"},
+    {"categoria": "WEC / Fórmula E", "titulo": "Stellantis confirma saída do WEC e da Fórmula E", "resumo": "O grupo anunciou o fim dos programas de fábrica nos Mundiais da FIA. A Peugeot encerra o projeto 9X8 no WEC, e Citroën e Opel deixam a Fórmula E após a temporada 2026-27.", "fonte": "RACER / Grande Prêmio"},
+    {"categoria": "F1", "titulo": "Bearman renova com a Haas e fecha o grid de 2027", "resumo": "A Haas confirmou Oliver Bearman para 2027, ao lado do brasileiro Rafael Câmara. Era a última vaga em aberto: as 11 equipes já têm seus 22 titulares definidos.", "fonte": "Sky Sports / Grande Prêmio"},
+    {"categoria": "F1", "titulo": "Bortoleto pontua no Catar; Câmara é punido", "resumo": "Gabriel Bortoleto saiu de 13º e segurou Bearman até o fim para levar o último ponto. Rafael Câmara perdeu três posições no grid por atrapalhar o compatriota na classificação e terminou em 16º.", "fonte": "Grande Prêmio"},
+    {"categoria": "MotoGP", "titulo": "Bezzecchi é vice e Aprilia leva o título de construtores", "resumo": "Marco Bezzecchi venceu a sprint de Valência e fechou o ano em 2º, com 419 pontos, três à frente de Jorge Martín. A Aprilia terminou com 635 pontos entre os construtores, contra 614 da Ducati.", "fonte": "MCNews / Crash.net"},
+    {"categoria": "F1", "titulo": "Ferrari garante o vice; Red Bull e McLaren empatam", "resumo": "Com 531 pontos, a Ferrari assegurou o 2º lugar entre os construtores, atrás da campeã Mercedes. Red Bull e McLaren chegam a Abu Dhabi empatadas com 456 pontos na briga pelo 3º lugar.", "fonte": "RaceFans / Grande Prêmio"}
+  ]
+}
