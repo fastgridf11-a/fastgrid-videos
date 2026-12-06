@@ -188,5 +188,16 @@
       ]
     }
   ],
-  "pendentes": []
+  "pendentes": [
+    {
+      "data_hora": "2026-12-06 09:25",
+      "titulo": "Alex Dunne é campeão da Fórmula 2",
+      "fontes": [
+        "https://www.motorsportweek.com/2026/12/06/breaking-alex-dunne-crowned-f2-champion-in-abu-dhabi/",
+        "https://www.gpblog.com/en/news/f2-full-results-a-new-champion-is-crowned-in-abu-dhabi",
+        "https://asianmotorsport.com/dunne-f2-champion-abu-dhabi-feature-race-2026/"
+      ],
+      "pasta": "noticias/posts/2026-12-06-09h_urgente"
+    }
+  ]
 }
