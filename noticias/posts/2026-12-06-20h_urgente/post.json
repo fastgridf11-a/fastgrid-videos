@@ -1,0 +1,12 @@
+{
+  "tipo": "urgente",
+  "pasta": "noticias/posts/2026-12-06-20h_urgente",
+  "noticias": [
+    {
+      "categoria": "F1",
+      "titulo": "Norris é punido e McLaren perde o 3º lugar para a Red Bull",
+      "resumo": "Norris levou 5s por ganhar vantagem fora da pista na briga com Russell e caiu de 4º para 5º em Abu Dhabi. Com isso, a Red Bull fecha o Mundial de Construtores em 3º, com 485 pontos contra 484. A McLaren discorda da decisão.",
+      "fonte": "Formula1.com / Sky Sports / RACER"
+    }
+  ]
+}
