@@ -218,29 +218,36 @@
         "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-contract-extension-season-finale-how-long-calendar/",
         "https://www.autoracing.com.br/gp-abu-dhabi-renova-contrato-f1-2040/"
       ]
-    }
-  ],
-  "pendentes": [
+    },
     {
-      "data_hora": "2026-12-06 09:25",
-      "titulo": "Alex Dunne é campeão da Fórmula 2",
+      "data": "2026-12-06",
+      "tipo": "urgente",
+      "status": "expirada",
+      "pasta": "noticias/posts/2026-12-06-09h_urgente",
+      "titulos": [
+        "Alex Dunne é campeão da Fórmula 2"
+      ],
       "fontes": [
         "https://www.motorsportweek.com/2026/12/06/breaking-alex-dunne-crowned-f2-champion-in-abu-dhabi/",
         "https://www.gpblog.com/en/news/f2-full-results-a-new-champion-is-crowned-in-abu-dhabi",
         "https://asianmotorsport.com/dunne-f2-champion-abu-dhabi-feature-race-2026/"
-      ],
-      "pasta": "noticias/posts/2026-12-06-09h_urgente"
+      ]
     },
     {
-      "data_hora": "2026-12-06 20:25",
-      "titulo": "Norris é punido e McLaren perde o 3º lugar para a Red Bull",
+      "data": "2026-12-06",
+      "tipo": "urgente",
+      "status": "expirada",
+      "pasta": "noticias/posts/2026-12-06-20h_urgente",
+      "titulos": [
+        "Norris é punido e McLaren perde o 3º lugar para a Red Bull"
+      ],
       "fontes": [
         "https://www.formula1.com/en/latest/article/the-team-disagrees-with-the-decision-stella-reflects-on-mclaren-losing-p3-in-standings-after-norris-penalty.5W4cW45o9Gw652o9WYmRyE",
         "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
         "https://racer.com/2026/12/06/norris-penalty-sees-mclaren-lose-third-place-in-constructors-championship-to-red-bull-by-a-point",
         "https://www.the-race.com/formula-1/mclaren-weighs-up-challenging-lando-norris-f1-abu-dhabi-penalty/"
-      ],
-      "pasta": "noticias/posts/2026-12-06-20h_urgente"
+      ]
     }
-  ]
+  ],
+  "pendentes": []
 }
