@@ -1,0 +1,16 @@
+{
+  "tipo": "semanal",
+  "pasta": "noticias/posts/2026-12-07_semanal",
+  "periodo": "30 de novembro a 6 de dezembro",
+  "gancho": "Verstappen roubou a vitória de Piastri na penúltima volta do ano",
+  "noticias": [
+    {"categoria": "F1", "titulo": "Verstappen vence em Abu Dhabi na penúltima volta", "resumo": "Max Verstappen largou em 4º, apostou em duas paradas e passou Oscar Piastri na volta 57 de 58. Antonelli, o campeão, foi 3º. O holandês dedicou a vitória ao tio, que morreu durante a semana.", "fonte": "Formula1.com / Grande Prêmio"},
+    {"categoria": "F1", "titulo": "Norris é punido e McLaren perde o 3º lugar por 1 ponto", "resumo": "Norris levou 5s por ganhar vantagem fora da pista contra Russell e caiu para 5º. A Red Bull fechou o Mundial de Construtores com 485 pontos, contra 484. A McLaren discorda e avalia pedir revisão.", "fonte": "Formula1.com / Sky Sports"},
+    {"categoria": "F2", "titulo": "Alex Dunne é campeão da Fórmula 2", "resumo": "O rival Nikola Tsolov foi atingido por Mari Boya e abandonou na primeira volta. Dunne, da Rodin, ainda herdou a vitória em Abu Dhabi após a desclassificação de Ugo Ugochukwu e fechou com 242 pontos, contra 220.", "fonte": "Autosport / Grande Prêmio"},
+    {"categoria": "IMSA", "titulo": "Verstappen vai correr as 24 Horas de Daytona", "resumo": "O holandês estreia na prova em janeiro de 2027 com um Mercedes-AMG GT3 da Lone Star Racing, na classe GTD Pro. Ele divide o carro #03 com Jules Gounon e Daniel Juncadella.", "fonte": "Autosport / PlanetF1"},
+    {"categoria": "F1", "titulo": "Verstappen e Lambiase encerram parceria de dez anos", "resumo": "Abu Dhabi foi a última corrida de Gianpiero Lambiase como engenheiro de Max. Ele vai para a McLaren como diretor de corridas, com chegada prevista até 2028. Tom Hart assume o rádio do holandês em 2027.", "fonte": "Sky Sports / Crash.net"},
+    {"categoria": "F1", "titulo": "Bortoleto abandona e Audi termina atrás da Haas", "resumo": "Um problema hidráulico tirou Gabriel Bortoleto da última corrida do ano. Ele fecha 2026 com 15 pontos, um a mais que Hülkenberg. Rafael Câmara foi 15º, e a Haas segurou o 7º lugar entre as equipes.", "fonte": "Grande Prêmio / RaceFans"},
+    {"categoria": "WEC", "titulo": "Victor Martins troca a Alpine pela Aston Martin", "resumo": "O francês de 25 anos será piloto oficial da marca e vai guiar um dos Valkyrie na Hypercar em 2027. A Alpine deixou a categoria. A temporada do WEC começa no Catar, no fim de março.", "fonte": "RACER"},
+    {"categoria": "F1", "titulo": "Abu Dhabi renova e segue no calendário até 2040", "resumo": "O novo acordo acrescenta dez anos ao contrato do GP, que ia até 2030. Yas Marina também mantém o posto de palco da última corrida da temporada.", "fonte": "Speedcafe / Autoracing"}
+  ]
+}
