@@ -12,19 +12,19 @@ Status: aguardando aprovação do Gabriel.
 
 Fora da pauta: V8 aprovado para 2030 (já está como urgente aguardando aprovação hoje); Pérez dizendo que a Cadillac é o "último capítulo" até 2029 (parecido com o item de 19/11); pedido de revisão da McLaren contra a punição de Norris (o caso já saiu no resumo semanal; dá pra trocar se o Gabriel quiser); Hadjar emburrado na foto da vitória do Verstappen (alternativa leve ao item 4); cirurgia de Jorge Martín (saúde).
 
-## Narração (~125 palavras, ~45s)
+## Narração (~120 palavras, ~45s)
 
-Boatos no GP. A temporada acabou, mas o paddock não parou de falar.
+Boatos no GP. A temporada acabou, mas o paddock não parou.
 
-Confirmado: Jonathan Wheatley é o novo chefe da Aston Martin a partir de janeiro. Adrian Newey sai do cargo e fica só com a parte técnica.
+Confirmado: Jonathan Wheatley é o novo chefe da Aston Martin a partir de janeiro. Adrian Newey fica só com a parte técnica.
 
-Opinião: Verstappen nem quis andar no teste de Abu Dhabi. Pra ele, o carro deste ano é ruim de guiar, e ele disse que não encosta mais nele.
+Opinião: Verstappen nem quis andar no teste de Abu Dhabi. Disse que o carro deste ano é ruim de guiar e que não encosta mais nele.
 
-Opinião: Hamilton elogiou a pole do Hadjar e mandou um recado: a Red Bull melhorou depois que se livrou do velho. Sobrou pro Helmut Marko.
+Opinião: Hamilton elogiou a pole do Hadjar e disse que a Red Bull melhorou depois que se livrou do velho. Sobrou pro Helmut Marko.
 
-Opinião: Zak Brown entrou na treta da Cadillac. Se a venda que a imprensa comenta sair, ele quer parte do dinheiro de volta pro esporte.
+Opinião: Zak Brown diz que, se sair a venda da Cadillac que a imprensa especula, parte do dinheiro tem que voltar pro esporte.
 
-Na MotoGP, Valentino Rossi mandou Agostini cuidar da própria vida e recusou jantar de paz com Márquez. Agostini chamou tudo de vulgar.
+Na MotoGP, Valentino Rossi mandou Agostini cuidar da própria vida e recusou um jantar de paz com Márquez. Agostini chamou tudo de vulgar.
 
 Hamilton exagerou ou falou a verdade? Comenta aí.
 
