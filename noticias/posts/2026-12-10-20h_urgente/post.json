@@ -1,0 +1,12 @@
+{
+  "tipo": "urgente",
+  "pasta": "noticias/posts/2026-12-10-20h_urgente",
+  "noticias": [
+    {
+      "categoria": "F1",
+      "titulo": "Wheatley é o novo chefe da Aston Martin",
+      "resumo": "A Aston Martin confirmou Jonathan Wheatley como chefe de equipe a partir de 2027. Adrian Newey deixa o cargo interino e segue como sócio e líder técnico. Wheatley vai comandar o time nas pistas e responder a Newey.",
+      "fonte": "Formula1.com / RaceFans"
+    }
+  ]
+}
