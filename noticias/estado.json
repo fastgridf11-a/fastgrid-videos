@@ -249,5 +249,16 @@
       ]
     }
   ],
-  "pendentes": []
+  "pendentes": [
+    {
+      "data_hora": "2026-12-10 09:40",
+      "titulo": "É oficial: o motor V8 volta à F1 em 2030",
+      "fontes": [
+        "https://www.the-race.com/formula-1/f1s-2030-v8-approved-overtake-mode-to-remain/",
+        "https://www.gpblog.com/en/news/world-motor-sport-council-gives-green-light-for-f1-v8-return",
+        "https://www.motorsportweek.com/2026/12/10/fia-f1-v8-meeting/"
+      ],
+      "pasta": "noticias/posts/2026-12-10-09h_urgente"
+    }
+  ]
 }

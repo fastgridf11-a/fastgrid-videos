@@ -1,0 +1,12 @@
+{
+  "tipo": "urgente",
+  "pasta": "noticias/posts/2026-12-10-09h_urgente",
+  "noticias": [
+    {
+      "categoria": "F1",
+      "titulo": "É oficial: o motor V8 volta à F1 em 2030",
+      "resumo": "O Conselho Mundial da FIA aprovou a base das regras de motor para 2030: V8 2.1 turbo, com combustível sustentável e parte elétrica menor, de cerca de 100 kW. As regras detalhadas saem em 2027.",
+      "fonte": "FIA / The Race / GPblog"
+    }
+  ]
+}
