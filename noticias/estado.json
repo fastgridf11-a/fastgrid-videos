@@ -247,28 +247,35 @@
         "https://racer.com/2026/12/06/norris-penalty-sees-mclaren-lose-third-place-in-constructors-championship-to-red-bull-by-a-point",
         "https://www.the-race.com/formula-1/mclaren-weighs-up-challenging-lando-norris-f1-abu-dhabi-penalty/"
       ]
-    }
-  ],
-  "pendentes": [
+    },
     {
-      "data_hora": "2026-12-10 09:40",
-      "titulo": "É oficial: o motor V8 volta à F1 em 2030",
+      "data": "2026-12-10",
+      "tipo": "urgente",
+      "status": "expirada",
+      "pasta": "noticias/posts/2026-12-10-09h_urgente",
+      "titulos": [
+        "É oficial: o motor V8 volta à F1 em 2030"
+      ],
       "fontes": [
         "https://www.the-race.com/formula-1/f1s-2030-v8-approved-overtake-mode-to-remain/",
         "https://www.gpblog.com/en/news/world-motor-sport-council-gives-green-light-for-f1-v8-return",
         "https://www.motorsportweek.com/2026/12/10/fia-f1-v8-meeting/"
-      ],
-      "pasta": "noticias/posts/2026-12-10-09h_urgente"
+      ]
     },
     {
-      "data_hora": "2026-12-10 20:40",
-      "titulo": "Wheatley é o novo chefe da Aston Martin",
+      "data": "2026-12-10",
+      "tipo": "urgente",
+      "status": "expirada",
+      "pasta": "noticias/posts/2026-12-10-20h_urgente",
+      "titulos": [
+        "Wheatley é o novo chefe da Aston Martin"
+      ],
       "fontes": [
         "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
         "https://www.racefans.net/2026/12/10/aston-martin-confirms-appointment-of-wheatley-as-team-principal/",
         "https://sports.yahoo.com/f1/articles/jonathan-wheatley-appointed-aston-martin-174929988.html"
-      ],
-      "pasta": "noticias/posts/2026-12-10-20h_urgente"
+      ]
     }
-  ]
+  ],
+  "pendentes": []
 }
