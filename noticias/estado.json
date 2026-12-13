@@ -279,7 +279,7 @@
     {
       "data": "2026-12-12",
       "tipo": "urgente",
-      "status": "expirada",
+      "status": "publicada",
       "pasta": "noticias/posts/2026-12-12-20h_urgente",
       "titulos": [
         "Felipe Fraga é tricampeão da Stock Car"
@@ -288,7 +288,10 @@
         "https://grandepremio.com/br/stock-car/fraga-celebra-tricampeonato-da-stock-car-e-exalta-campanha-nao-tinha-como-nao-ser-nosso/",
         "https://www.autoracing.com.br/felipe-fraga-conquista-o-tricampeonato-da-stock-car/",
         "https://www.terra.com.br/esportes/automobilismo/stock-car/stock-car-massa-vence-corrida-1-em-interlagos-fraga-conquista-tricampeonato,23b895ecceec7f13d05a24793b0e990e2cgmdg4t.html"
-      ]
+      ],
+      "data_publicacao": "2026-12-13T14:40:00-03:00",
+      "media_id": "18135284387475089",
+      "verificador": "aprovado com correções (Claude)"
     }
   ],
   "pendentes": []
