@@ -292,6 +292,32 @@
       "data_publicacao": "2026-12-13T14:40:00-03:00",
       "media_id": "18135284387475089",
       "verificador": "aprovado com correções (Claude)"
+    },
+    {
+      "data": "2026-12-14",
+      "tipo": "semanal",
+      "pasta": "noticias/posts/2026-12-14_semanal",
+      "media_id": "18027177908946308",
+      "titulos": [
+        "Vasseur deixa a Ferrari depois de quatro temporadas",
+        "É oficial: o motor V8 volta à F1 em 2030",
+        "Fraga é tricampeão e Salas vence a final em Interlagos",
+        "FIA rejeita recurso e Red Bull fica com o 3º lugar",
+        "Rossi provoca Márquez e Agostini, que rebate",
+        "Wheatley é o novo chefe da Aston Martin",
+        "FIA libera Nascar e Indy para correr fora da América do Norte",
+        "Antonelli recebe o troféu de campeão em Xangai"
+      ],
+      "fontes": [
+        "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/",
+        "https://racer.com/2026/12/10/f1-s-return-to-v8s-in-2030-nascar-and-indycar-expansion-officially-ratified-by-wmsc",
+        "https://www.autoracing.com.br/guilherme-salas-vence-em-interlagos-e-garante-vice-campeonato-da-stock-car-2026/",
+        "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/",
+        "https://www.crash.net/motogp/news/1112249/1/valentino-rossi-attacks-marc-marquez-agostini-explosive-new-interview",
+        "https://www.racefans.net/2026/12/10/aston-martin-confirms-appointment-of-wheatley-as-team-principal/",
+        "https://www.jayski.com/2026/12/12/fia-gives-nascar-permission-to-stage-races-outside-north-america/",
+        "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala"
+      ]
     }
   ],
   "pendentes": []
