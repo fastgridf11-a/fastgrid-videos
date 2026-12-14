@@ -79,8 +79,8 @@ def camada_texto(beat, tag, credito, band_h):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     # marca
-    d.rectangle([60, 78, 78, 96], fill=VERMELHO + (255,))
-    d.text((92, 66), "FASTGRID", font=fonte("blackit", 38), fill=BRANCO + (255,))
+    fg = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fg.png")).convert("RGBA").resize((96, 96), Image.LANCZOS)
+    lay.alpha_composite(fg, (52, 44))
     final = beat.get("final")
     if final:
         linhas, passo = render_titulo(beat["titulo"], maior=150, menor=90, max_l=4)
