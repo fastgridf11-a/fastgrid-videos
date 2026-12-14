@@ -1,0 +1,16 @@
+{
+  "tipo": "semanal",
+  "pasta": "noticias/posts/2026-12-14_semanal",
+  "periodo": "7 a 14 de dezembro",
+  "gancho": "Bomba em Maranello: Vasseur pediu demissão da Ferrari",
+  "noticias": [
+    {"categoria": "F1", "titulo": "Vasseur deixa a Ferrari depois de quatro temporadas", "resumo": "A Ferrari aceitou nesta segunda (14) o pedido de demissão de Fred Vasseur, que alegou motivos pessoais. O CEO Benedetto Vigna assume o time de forma interina, e o novo chefe será anunciado antes de 2027.", "fonte": "Autosport / RacingNews365"},
+    {"categoria": "F1", "titulo": "É oficial: o motor V8 volta à F1 em 2030", "resumo": "O Conselho Mundial da FIA aprovou a base do novo motor: V8 2.1 turbo, com combustível sustentável e cerca de 100 kW de potência elétrica. O regulamento detalhado será votado em junho de 2027.", "fonte": "RACER / The Race"},
+    {"categoria": "Stock Car", "titulo": "Fraga é tricampeão e Salas vence a final em Interlagos", "resumo": "Felipe Fraga garantiu o título no sábado e ergueu a taça no domingo, dez anos depois do primeiro. Guilherme Salas venceu a última corrida e ficou com o vice por dois pontos sobre Di Mauro.", "fonte": "Autoracing / Grande Prêmio"},
+    {"categoria": "F1", "titulo": "FIA rejeita recurso e Red Bull fica com o 3º lugar", "resumo": "Os comissários negaram o pedido de revisão da McLaren sobre a punição de Norris em Abu Dhabi. As novas imagens não foram consideradas significativas. A Red Bull termina um ponto à frente, e não cabe mais recurso.", "fonte": "Autosport / RACER"},
+    {"categoria": "MotoGP", "titulo": "Rossi provoca Márquez e Agostini, que rebate", "resumo": "Num podcast, Valentino Rossi criticou a festa pelo título de Márquez e mandou Agostini cuidar da própria vida. O italiano de 15 títulos respondeu que ficou surpreso e chateado com o tom do conterrâneo.", "fonte": "Crash.net / GPblog"},
+    {"categoria": "F1", "titulo": "Wheatley é o novo chefe da Aston Martin", "resumo": "A equipe confirmou Jonathan Wheatley como chefe a partir de 2027. Adrian Newey deixa o cargo interino e segue como sócio e líder técnico, com Wheatley respondendo a ele.", "fonte": "Formula1.com / RaceFans"},
+    {"categoria": "Nascar / Indy", "titulo": "FIA libera Nascar e Indy para correr fora da América do Norte", "resumo": "O Conselho Mundial aprovou um acordo de dez anos que permite às duas categorias até três corridas por ano em outros continentes. A Indy já tem Barcelona marcada para 2027.", "fonte": "RACER / Jayski"},
+    {"categoria": "F1", "titulo": "Antonelli recebe o troféu de campeão em Xangai", "resumo": "Kimi Antonelli e a Mercedes levantaram as taças de 2026 na festa de gala da FIA, pela primeira vez na China. Vice-campeão, Verstappen não foi à cerimônia por motivos pessoais.", "fonte": "Crash.net / PlanetF1"}
+  ]
+}
