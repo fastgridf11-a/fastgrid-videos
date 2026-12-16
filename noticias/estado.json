@@ -318,6 +318,25 @@
         "https://www.jayski.com/2026/12/12/fia-gives-nascar-permission-to-stage-races-outside-north-america/",
         "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala"
       ]
+    },
+    {
+      "data": "2026-12-16",
+      "data_hora": "2026-12-16 20:25 BRT",
+      "tipo": "urgente",
+      "status": "publicada",
+      "pasta": "noticias/posts/2026-12-16-20h_urgente",
+      "titulo": "Campeão da F2, Alex Dunne vai para a Indy",
+      "titulos": [
+        "Campeão da F2, Alex Dunne vai para a Indy"
+      ],
+      "fontes": [
+        "https://www.indycar.com/news/2026/12/12-16-dcr-news",
+        "https://sports.yahoo.com/indycar/articles/f2-champion-alex-dunne-completes-151215035.html",
+        "https://crash.net/f1/news/1112420/1/f2-champion-confirms-next-career-move-major-signing",
+        "https://racer.com/2026/12/16/f2-champion-dunne-confirmed-at-dcr-for-2027-indycar-season"
+      ],
+      "media_id": "18118698194160762",
+      "verificador": "aprovado"
     }
   ],
   "pendentes": []
