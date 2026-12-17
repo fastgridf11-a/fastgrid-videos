@@ -38,6 +38,10 @@ C = {
     "il_2023.jpg": "Foto: Boaventuravinicius · CC BY-SA 4.0",
     "il_sat.jpg": "Imagem: Planet Labs · CC BY-SA 4.0",
     "map_interlagos_1940_1989.png": "Mapa: MotorOilStains · CC BY-SA 3.0",
+    "halo_expo.jpg": "Foto: Hullian111 · CC BY-SA 4.0",
+    "monaco_sat.jpg": "Imagem: Planet Labs · CC BY-SA 4.0",
+    "baku_sat.jpg": "Imagem: Planet Labs · CC BY-SA 4.0",
+    "lemans_b.jpg": "Foto: Mike Roberts · CC BY-SA 2.0",
 }
 MAPC = {
     "nord.npy": "Mapa: Pitlane02 · CC BY-SA 3.0 (redesenhado)",
@@ -46,6 +50,7 @@ MAPC = {
     "monza10.npy": "Mapa: Byggxx · CC BY-SA 3.0 (redesenhado)",
     "il1979.npy": ZEM + " (redesenhado)",
     "il2014r.npy": "Mapa: Sas1998 · CC BY-SA 4.0 (redesenhado)",
+    "jeddah.npy": "Mapa: ごひょううべこ · CC BY-SA 4.0 (redesenhado)",
 }
 
 
@@ -202,6 +207,49 @@ caps["cap5"] = dict(audio="audio/cap5.mp3", pre=0.4, beats=[
     F("E muito piloto brasileiro que aprendeu a correr no traçado antigo jura até hoje que ele era o melhor de todos.",
       "il_2023.jpg", "fade", s0=1.2, s1=1.05),
 ], pos=1.2)
+
+caps["cap6"] = dict(audio="audio/cap6.mp3", pre=0.4, beats=[
+    CARD("Então o que fez a Fórmula 1 sair dessas pistas? Foi uma mudança de mentalidade.", "O QUE *MUDOU*", "CAPÍTULO 6", "Da coragem à segurança", "halo_expo.jpg"),
+    T("Até os anos sessenta, morrer fazia parte do esporte, e muita gente achava isso normal.", "MORRER FAZIA PARTE DO *ESPORTE*", sub="Assim se pensava até os anos 60", img="lemans_b.jpg", trans="fade", maior=110),
+    T("Pilotos como o Jackie Stewart começaram a cobrar o básico: barreira de proteção, médico no autódromo, resgate rápido, cinto de segurança.",
+      "COBRAR O *BÁSICO*", sub="Barreira · médico no autódromo · resgate rápido · cinto", img="f312t_goodwood.jpg", trans="whip"),
+    T("As pistas longas demais não tinham como oferecer isso. Por isso elas foram encurtadas ou abandonadas.",
+      "ENCURTADAS OU *ABANDONADAS*", img="monza_anello13.jpg", trans="faixas", maior=120),
+    dict(txt="Depois vieram as áreas de escape asfaltadas, as barreiras que absorvem impacto, os carros com célula de sobrevivência e, em dois mil e dezoito, o Halo,",
+         tipo="linha", itens=[["ESCAPE", "Áreas de escape\nasfaltadas"], ["BARREIRAS", "Que absorvem\nimpacto"], ["CÉLULA", "De sobrevivência\nnos carros"], ["2018", "Chega\no Halo"]], trans="wipe"),
+    F("aquela barra em cima do cockpit que muita gente achou feia e que já salvou vidas.", "halo_expo.jpg", "flash", chip="HALO · DESDE 2018", s0=1.3, s1=1.45, fx0=0.62, fy0=0.62, fx1=0.68, fy1=0.66),
+    T("Hoje, uma pista precisa de licença da FIA pra receber a Fórmula 1. E nenhuma daquelas pistas antigas, do jeito que eram, passaria nessa vistoria.",
+      "LICENÇA DA *FIA*", sub="Nenhuma pista antiga passaria na vistoria", img="il_2023.jpg", trans="punch", maior=150),
+], pos=1.0)
+
+caps["cap7"] = dict(audio="audio/cap7.mp3", pre=0.4, beats=[
+    CARD("Mas isso quer dizer que a F1 de hoje só tem pista tranquila? Nem de longe.", "AS PERIGOSAS DE *HOJE*", "CAPÍTULO 7", "Mônaco · Baku · Jeddah", "monaco_sat.jpg"),
+    F("Mônaco continua sendo uma pista estreita, cheia de muro, onde qualquer erro termina na barreira.", "monaco_sat.jpg", "whip", chip="MÔNACO", s0=1.05, s1=1.45),
+    F("Baku tem uma das retas mais longas do calendário e um trecho pelo centro histórico tão apertado que mal passam dois carros lado a lado.", "baku_sat.jpg", "whip", chip="BAKU · AZERBAIJÃO", s0=1.05, s1=1.4),
+    dict(txt="E aí tem Jeddah, na Arábia Saudita. É a pista de rua mais rápida da história da Fórmula 1.", tipo="mapa_img", png="map_jeddah_limpo.png",
+         rotulo="JEDDAH · ARÁBIA SAUDITA", rotulo2="A pista de rua mais rápida da F1", caixa=(800, 160, 1040, 760), trans="punch",
+         cred="Mapa: Wikimedia Commons (2023 F1 CourseLayout Saudi-Arabia) · CC BY-SA 4.0"),
+    N("São vinte e sete curvas, e a média de velocidade passa de duzentos e cinquenta quilômetros por hora, só atrás de Monza no calendário.",
+      valor=250, suf=" KM/H", rotulo="DE MÉDIA EM JEDDAH", sub="27 curvas · só Monza é mais rápida", trans="punch"),
+    T("Tudo isso com muros de concreto colados na pista.", "MUROS DE *CONCRETO*", img="baku_sat.jpg", trans="glitch", maior=150),
+    T("A diferença é que, hoje, essas pistas têm tudo que as antigas não tinham: barreiras modernas, resgate em segundos e carros muito mais fortes. O perigo continua existindo. Mas ele é calculado.",
+      "O PERIGO É *CALCULADO*", sub="Barreiras modernas · resgate em segundos · carros mais fortes", trans="faixas", maior=130),
+], pos=1.0)
+
+caps["cap8"] = dict(audio="audio/cap8.mp3", pre=0.3, fade_out=1.5, beats=[
+    M("Nordschleife,", "nord.npy", trans="wipe", rotulo="NORDSCHLEIFE", t_desenho=1.2),
+    M("Spa antiga,", "spa1950.npy", trans="whip", rotulo="SPA ANTIGA", t_desenho=1.0),
+    dict(txt="as curvas de parede de Monza,", tipo="mapa_img", png="map_monza_10km.png", rotulo="MONZA COM O OVAL", caixa=(800, 300, 1020, 520), trans="whip",
+         t_desenho=1.2, cred="Mapa: Byggxx · CC BY-SA 3.0"),
+    FC("Pescara,", "pescara_osm.png", "whip"),
+    M("Interlagos de oito quilômetros.", "il1979.npy", trans="whip", rotulo="INTERLAGOS ANTIGA", t_desenho=1.4),
+    F("Cada uma dessas pistas tem uma história de coragem, e também um preço que foi alto demais.", "nord_brunnchen.jpg", "fade", s0=1.2, s1=1.05),
+    F("Algumas viraram estrada de novo, outras viraram museu a céu aberto.", "monza_anello1.jpg", "fade", s0=1.05, s1=1.2),
+    T("E agora eu quero saber: se você pudesse trazer uma delas de volta pra Fórmula 1, com toda a segurança de hoje, qual seria? Escreve aí nos comentários.",
+      "QUAL PISTA DEVERIA *VOLTAR?*", sub="Escreve aí nos comentários", trans="punch", maior=140),
+    T("Se você curtiu, se inscreve no canal Fast Grid e ativa o sininho, que tem muita história do automobilismo vindo por aí. Valeu, e até o próximo vídeo.",
+      "INSCREVA-SE NO *FAST GRID*", sub="E ativa o sininho", trans="faixas", maior=100),
+], pos=2.0)
 
 if __name__ == "__main__":
     os.makedirs(os.path.join(D, "json"), exist_ok=True)
