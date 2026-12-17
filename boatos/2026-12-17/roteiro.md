@@ -26,6 +26,6 @@ Boatos no GP. Semana de terremoto em Maranello. Confirmado: Fred Vasseur pediu d
 | 3 | OPINIÃO | F1 | ECCLESTONE DISPARA | Para Ecclestone, pilotos derrubaram Vasseur · "Primeira coisa que eu faria: dispensar Hamilton" |
 | 4 | CONFIRMADO | F1 | LAMBIASE TEM DATA NA MCLAREN | Engenheiro do Verstappen começa em 1º/7/2027 |
 | 5 | BOATO | MotoGP | FERNÁNDEZ NA DUCATI? | Trackhouse liberou · vaga de Márquez ao lado de Acosta · Ducati ainda não anunciou |
-| Final | — | — | HORNER DARIA CERTO? | Comenta aí · Segue o @fast_grid pra não perder nada! |
+| Final | — | — | HORNER NA FERRARI DARIA CERTO? | Comenta aí · Segue o @fast_grid pra não perder nada! |
 
 Visual: boatos/gerar_video.py (fundo preto, faixas diagonais cinza, barra vermelha no topo, Inter, FAST GRID e @fast_grid). Selos: CONFIRMADO (verde), BOATO (vermelho), OPINIÃO (branco). Sem fotos nem imagens de transmissão.

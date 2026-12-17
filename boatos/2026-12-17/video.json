@@ -1,0 +1,62 @@
+{
+ "periodo": "Semana de 11 a 17/dez",
+ "gancho": "Terremoto em Maranello",
+ "blocos": [
+  {
+   "tipo": "abertura",
+   "fim": 3.66,
+   "narracao": "Boatos no GP. Semana de terremoto em Maranello."
+  },
+  {
+   "tipo": "item",
+   "fim": 12.32,
+   "selo": "CONFIRMADO",
+   "categoria": "F1",
+   "titulo": "Vasseur deixa a Ferrari",
+   "apoio": "Saída imediata por motivos pessoais · Benedetto Vigna assume de forma interina",
+   "narracao": "Confirmado: Fred Vasseur pediu demissão da Ferrari, por motivos pessoais. O CEO Benedetto Vigna assume o time de forma interina."
+  },
+  {
+   "tipo": "item",
+   "fim": 22.87,
+   "selo": "BOATO",
+   "categoria": "F1",
+   "titulo": "Horner na Ferrari?",
+   "apoio": "Ralf Schumacher: Hamilton quer Horner no comando · Hamilton não confirmou",
+   "narracao": "Boato: Christian Horner na Ferrari? Ralf Schumacher diz que Hamilton quer o ex-chefe da Red Bull no comando e que os dois conversam com frequência. Hamilton não confirmou."
+  },
+  {
+   "tipo": "item",
+   "fim": 31.51,
+   "selo": "OPINIÃO",
+   "categoria": "F1",
+   "titulo": "Ecclestone dispara",
+   "apoio": "Para Ecclestone, pilotos derrubaram Vasseur · \"Primeira coisa que eu faria: dispensar Hamilton\"",
+   "narracao": "Opinião: Bernie Ecclestone acha que foram os pilotos que derrubaram o Vasseur, e disse que a primeira coisa que ele faria agora seria dispensar o Hamilton."
+  },
+  {
+   "tipo": "item",
+   "fim": 38.14,
+   "selo": "CONFIRMADO",
+   "categoria": "F1",
+   "titulo": "Lambiase tem data na McLaren",
+   "apoio": "Engenheiro do Verstappen começa em 1º/7/2027",
+   "narracao": "Confirmado: Gianpiero Lambiase, o engenheiro do Verstappen, começa na McLaren em primeiro de julho do ano que vem."
+  },
+  {
+   "tipo": "item",
+   "fim": 45.41,
+   "selo": "BOATO",
+   "categoria": "MotoGP",
+   "titulo": "Fernández na Ducati?",
+   "apoio": "Trackhouse liberou · vaga de Márquez ao lado de Acosta · Ducati ainda não anunciou",
+   "narracao": "Na MotoGP, a Trackhouse liberou Raúl Fernández, e segundo a imprensa ele vai pra Ducati de fábrica, na vaga do Márquez."
+  },
+  {
+   "tipo": "final",
+   "fim": 48.35,
+   "titulo": "Horner na Ferrari daria certo?",
+   "narracao": "Horner na Ferrari daria certo? Comenta aí."
+  }
+ ]
+}
