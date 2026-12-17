@@ -1,0 +1,82 @@
+{
+ "audio": "audio/cap7.mp3",
+ "pre": 1.6,
+ "beats": [
+  {
+   "txt": "Mas isso quer dizer que a F1 de hoje só tem pista tranquila? Nem de longe.",
+   "tipo": "card",
+   "titulo": "AS PERIGOSAS DE *HOJE*",
+   "tag": "CAPÍTULO 7",
+   "sub": "Mônaco · Baku · Jeddah",
+   "img": "monaco_sat.jpg",
+   "trans": "wipe",
+   "cred": "Imagem: Planet Labs · CC BY-SA 4.0"
+  },
+  {
+   "txt": "Mônaco continua sendo uma pista estreita, cheia de muro, onde qualquer erro termina na barreira.",
+   "tipo": "foto",
+   "img": "monaco_sat.jpg",
+   "trans": "whip",
+   "cred": "Imagem: Planet Labs · CC BY-SA 4.0",
+   "chip": "MÔNACO",
+   "s0": 1.05,
+   "s1": 1.45
+  },
+  {
+   "txt": "Baku tem uma das retas mais longas do calendário e um trecho pelo centro histórico tão apertado que mal passam dois carros lado a lado.",
+   "tipo": "foto",
+   "img": "baku_sat.jpg",
+   "trans": "whip",
+   "cred": "Imagem: Planet Labs · CC BY-SA 4.0",
+   "chip": "BAKU · AZERBAIJÃO",
+   "s0": 1.05,
+   "s1": 1.4
+  },
+  {
+   "txt": "E aí tem Jeddah, na Arábia Saudita. É a pista de rua mais rápida da história da Fórmula 1.",
+   "tipo": "mapa_img",
+   "png": "map_jeddah_limpo.png",
+   "rotulo": "JEDDAH · ARÁBIA SAUDITA",
+   "rotulo2": "A pista de rua mais rápida da F1",
+   "caixa": [
+    800,
+    160,
+    1040,
+    760
+   ],
+   "trans": "punch",
+   "cred": "Mapa: Wikimedia Commons (2023 F1 CourseLayout Saudi-Arabia) · CC BY-SA 4.0"
+  },
+  {
+   "txt": "São vinte e sete curvas, e a média de velocidade passa de duzentos e cinquenta quilômetros por hora, só atrás de Monza no calendário.",
+   "tipo": "numero",
+   "trans": "punch",
+   "valor": 250,
+   "suf": " KM/H",
+   "rotulo": "DE MÉDIA EM JEDDAH",
+   "sub": "27 curvas · só Monza é mais rápida",
+   "cred": ""
+  },
+  {
+   "txt": "Tudo isso com muros de concreto colados na pista.",
+   "tipo": "texto",
+   "titulo": "MUROS DE *CONCRETO*",
+   "sub": null,
+   "img": "baku_sat.jpg",
+   "trans": "glitch",
+   "cred": "Imagem: Planet Labs · CC BY-SA 4.0",
+   "maior": 150
+  },
+  {
+   "txt": "A diferença é que, hoje, essas pistas têm tudo que as antigas não tinham: barreiras modernas, resgate em segundos e carros muito mais fortes. O perigo continua existindo. Mas ele é calculado.",
+   "tipo": "texto",
+   "titulo": "O PERIGO É *CALCULADO*",
+   "sub": "Barreiras modernas · resgate em segundos · carros mais fortes",
+   "img": null,
+   "trans": "faixas",
+   "cred": "",
+   "maior": 130
+  }
+ ],
+ "pos": 1.8
+}

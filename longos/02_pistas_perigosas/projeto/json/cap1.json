@@ -1,0 +1,132 @@
+{
+ "audio": "audio/cap1.mp3",
+ "pre": 1.6,
+ "beats": [
+  {
+   "txt": "Alemanha, montanhas Eifel. Aqui fica o Nürburgring,",
+   "tipo": "card",
+   "titulo": "*NORDSCHLEIFE*",
+   "tag": "CAPÍTULO 1",
+   "sub": "Alemanha · 1951 a 1976",
+   "img": "nord_brunnchen.jpg",
+   "trans": "wipe",
+   "cred": "Foto: BedaNo1 · CC BY-SA 3.0"
+  },
+  {
+   "txt": "e a parte antiga dele, a Nordschleife, ganhou um apelido do Jackie Stewart: o Inferno Verde.",
+   "tipo": "foto",
+   "img": "nord_brunnchen.jpg",
+   "trans": "whip",
+   "cred": "Foto: BedaNo1 · CC BY-SA 3.0",
+   "titulo": "O *INFERNO VERDE*",
+   "maior": 150,
+   "y": 760,
+   "s0": 1.05,
+   "s1": 1.2
+  },
+  {
+   "txt": "Na versão que a F1 usava nos anos setenta, a volta tinha vinte e dois vírgula oito quilômetros. Pra comparar, é mais de cinco vezes o tamanho de Interlagos.",
+   "tipo": "mapa",
+   "npy": "nord.npy",
+   "trans": "punch",
+   "cred": "Mapa: Pitlane02 · CC BY-SA 3.0 (redesenhado)",
+   "km": 22.8,
+   "rotulo": "POR VOLTA (1967–1976)",
+   "rotulo2": "Interlagos hoje: 4,3 km"
+  },
+  {
+   "txt": "E entre o ponto mais alto e o mais baixo da pista, eram cerca de trezentos metros de diferença. Subida, descida, curva cega, salto.",
+   "tipo": "numero",
+   "trans": "punch",
+   "valor": 300,
+   "suf": " M",
+   "rotulo": "DE DESNÍVEL",
+   "img": "nord_fuchs.jpg",
+   "cred": "Foto: BUICK REGAL · CC BY 2.0"
+  },
+  {
+   "txt": "A Fórmula 1 correu lá pela primeira vez em mil novecentos e cinquenta e um, com vitória do Alberto Ascari. E por vinte e cinco anos, a Nordschleife foi o teste máximo de um piloto.",
+   "tipo": "foto_contida",
+   "img": "nord_fuchs.jpg",
+   "trans": "wipe",
+   "cred": "Foto: BUICK REGAL · CC BY 2.0",
+   "chip": "F1 NA NORDSCHLEIFE · 1951 A 1976"
+  },
+  {
+   "txt": "Um cara dominou essa pista como ninguém: Niki Lauda.",
+   "tipo": "foto",
+   "img": "f312t_goodwood.jpg",
+   "trans": "flash",
+   "cred": "Foto: Nic Redhead · CC BY-SA 2.0",
+   "chip": "FERRARI 312T",
+   "s0": 1.1,
+   "s1": 1.25,
+   "fx0": 0.35,
+   "fx1": 0.55
+  },
+  {
+   "txt": "Em mil novecentos e setenta e cinco, ele virou em seis minutos e cinquenta e oito segundos. Foi o único piloto a dar a volta completa abaixo dos sete minutos.",
+   "tipo": "numero",
+   "trans": "punch",
+   "valor": 0,
+   "texto": "6:58,6",
+   "rotulo": "A VOLTA DO LAUDA EM 1975",
+   "sub": "O único abaixo de 7 minutos",
+   "img": "nord_brunnchen.jpg",
+   "fx": 0.7,
+   "cred": "Foto: BedaNo1 · CC BY-SA 3.0"
+  },
+  {
+   "txt": "Só que o Lauda conhecia a pista bem demais pra gostar dela. Com vinte e dois quilômetros, era impossível ter fiscais, bombeiros e médicos em todos os pontos.",
+   "tipo": "foto",
+   "img": "nord_breidscheid.jpg",
+   "trans": "whip",
+   "cred": "Foto: Martin Jakobsen · CC BY 2.0",
+   "chip": "22 KM PARA PROTEGER",
+   "s0": 1.05,
+   "s1": 1.2
+  },
+  {
+   "txt": "Em mil novecentos e setenta e seis, ele chegou a propor um boicote aos outros pilotos. A proposta não passou. E a própria organização já tinha decidido que aquela seria a última corrida da F1 na Nordschleife.",
+   "tipo": "foto",
+   "img": "f312t_nobg.jpg",
+   "trans": "fade",
+   "cred": "Foto: Tony Hisgett · CC BY-SA 4.0",
+   "chip": "1976 · O ÚLTIMO GP",
+   "s0": 1.1,
+   "s1": 1.25,
+   "fx0": 0.45,
+   "fx1": 0.55
+  },
+  {
+   "txt": "No dia primeiro de agosto, na segunda volta, a Ferrari do Lauda bateu e pegou fogo. Ele foi tirado do carro por outros pilotos, sobreviveu, e voltou a correr apenas seis semanas depois.",
+   "tipo": "texto",
+   "titulo": "1º DE AGOSTO DE *1976*",
+   "sub": "Lauda sobreviveu e voltou 6 semanas depois",
+   "img": null,
+   "trans": "glitch",
+   "cred": ""
+  },
+  {
+   "txt": "A corrida foi vencida pelo James Hunt. E aquele dia marcou o fim: foi a última corrida da Fórmula 1 em uma pista com mais de dez quilômetros.",
+   "tipo": "texto",
+   "titulo": "A ÚLTIMA DA F1 EM PISTA COM MAIS DE *10 KM*",
+   "sub": null,
+   "img": "nord_brunnchen.jpg",
+   "trans": "faixas",
+   "cred": "Foto: BedaNo1 · CC BY-SA 3.0",
+   "maior": 110
+  },
+  {
+   "txt": "Hoje, a Nordschleife continua viva. Tem as vinte e quatro horas de Nürburgring, corridas de GT e até gente comum pagando pra dar uma volta. Mas a Fórmula 1 nunca mais voltou pra ela.",
+   "tipo": "foto",
+   "img": "nord_porsche.jpg",
+   "trans": "whip",
+   "cred": "Foto: Agtlaw · CC BY-SA 3.0",
+   "chip": "HOJE: GT, 24 HORAS E TURISTAS",
+   "s0": 1.2,
+   "s1": 1.05
+  }
+ ],
+ "pos": 1.8
+}

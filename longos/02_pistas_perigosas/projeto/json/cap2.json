@@ -1,0 +1,111 @@
+{
+ "audio": "audio/cap2.mp3",
+ "pre": 1.6,
+ "beats": [
+  {
+   "txt": "Bélgica. Spa-Francorchamps. Hoje é a pista favorita de muito piloto.",
+   "tipo": "card",
+   "titulo": "SPA *ANTIGA*",
+   "tag": "CAPÍTULO 2",
+   "sub": "Bélgica · 1950 a 1970",
+   "img": "spa_circuito2022.jpg",
+   "trans": "wipe",
+   "cred": "Foto: United Autosports · CC BY-SA 2.0"
+  },
+  {
+   "txt": "Mas a Spa original era outra coisa. Eram catorze quilômetros de estradas públicas, ligando vilarejos no meio das Ardenas.",
+   "tipo": "mapa",
+   "npy": "spa1950.npy",
+   "trans": "punch",
+   "cred": "Mapa: Jiří Žemlička · domínio público (redesenhado)",
+   "km": 14.1,
+   "rotulo": "DE ESTRADAS PÚBLICAS",
+   "fechar": true
+  },
+  {
+   "txt": "Casas, postes, muros de pedra, tudo colado na pista. E era rápida. Rápida demais.",
+   "tipo": "foto",
+   "img": "spa_eau1997.jpg",
+   "trans": "whip",
+   "cred": "Foto: Matthead · CC BY-SA 2.5",
+   "chip": "EAU ROUGE",
+   "s0": 1.45,
+   "s1": 1.6,
+   "fx0": 0.25,
+   "fx1": 0.2,
+   "fy0": 0.75,
+   "fy1": 0.8
+  },
+  {
+   "txt": "Em mil novecentos e setenta, o Chris Amon deu uma volta com média de duzentos e quarenta e quatro quilômetros por hora. Numa estrada comum.",
+   "tipo": "numero",
+   "trans": "punch",
+   "valor": 244.7,
+   "casas": 1,
+   "rotulo": "KM/H DE MÉDIA NUMA VOLTA",
+   "sub": "Chris Amon · 1970",
+   "img": "spa_eau1999.jpg",
+   "cred": "Foto: NSX-Racer · CC BY 2.5"
+  },
+  {
+   "txt": "Foi lá, em mil novecentos e sessenta e seis, que o Jackie Stewart sofreu o acidente que mudou a história da segurança. Ele saiu da pista na chuva, ficou preso no carro, encharcado de combustível, e quem tirou ele de lá foram outros pilotos, o Graham Hill e o Bob Bondurant.",
+   "tipo": "texto",
+   "titulo": "*1966*",
+   "sub": "O acidente que mudou a segurança na F1",
+   "img": "spa_neve.jpg",
+   "trans": "glitch",
+   "cred": "Foto: David Edgar · CC BY-SA 3.0",
+   "maior": 220
+  },
+  {
+   "txt": "A partir dali, o Stewart virou o grande chato da segurança. E em mil novecentos e sessenta e nove, os pilotos boicotaram o Grande Prêmio da Bélgica porque as melhorias pedidas não tinham sido feitas.",
+   "tipo": "foto",
+   "img": "spa_eau1999.jpg",
+   "trans": "wipe",
+   "cred": "Foto: NSX-Racer · CC BY 2.5",
+   "chip": "1969 · OS PILOTOS BOICOTAM",
+   "s0": 1.25,
+   "s1": 1.08,
+   "fx0": 0.3,
+   "fx1": 0.6
+  },
+  {
+   "txt": "A F1 ainda voltou uma última vez em mil novecentos e setenta, com vitória do Pedro Rodríguez. Depois disso, a Spa antiga nunca mais recebeu a categoria.",
+   "tipo": "foto",
+   "img": "brm_p153.jpg",
+   "trans": "flash",
+   "cred": "Foto: Ben Sutherland · CC BY 2.0",
+   "chip": "BRM P153 · VENCEDORA EM 1970",
+   "s0": 1.05,
+   "s1": 1.2
+  },
+  {
+   "txt": "Em mil novecentos e setenta e nove, o circuito foi refeito com cerca de sete quilômetros, metade do tamanho, e a Fórmula 1 voltou em mil novecentos e oitenta e três.",
+   "tipo": "lado",
+   "a": {
+    "npy": "spa1950.npy",
+    "km": 14.1,
+    "ano": "ATÉ 1978"
+   },
+   "b": {
+    "npy": "spa1996.npy",
+    "km": 7.0,
+    "ano": "DESDE 1979",
+    "suav": 21
+   },
+   "msg": "METADE DO TAMANHO",
+   "trans": "faixas",
+   "cred": "Mapa: Jiří Žemlička · domínio público (redesenhado)"
+  },
+  {
+   "txt": "Eau Rouge, Raidillon, Blanchimont: os nomes famosos sobreviveram. Mas a pista de catorze quilômetros virou estrada de novo.",
+   "tipo": "foto",
+   "img": "spa_neve.jpg",
+   "trans": "fade",
+   "cred": "Foto: David Edgar · CC BY-SA 3.0",
+   "s0": 1.15,
+   "s1": 1.03
+  }
+ ],
+ "pos": 1.8
+}

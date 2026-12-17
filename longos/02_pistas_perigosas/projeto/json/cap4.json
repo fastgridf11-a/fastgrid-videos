@@ -1,0 +1,74 @@
+{
+ "audio": "audio/cap4.mp3",
+ "pre": 1.6,
+ "beats": [
+  {
+   "txt": "E se você achou a Nordschleife grande, olha essa. Pescara, Itália, mil novecentos e cinquenta e sete.",
+   "tipo": "card",
+   "titulo": "*PESCARA*",
+   "tag": "CAPÍTULO 4",
+   "sub": "Itália · 1957",
+   "img": "pescara_acerbo1.jpg",
+   "trans": "wipe",
+   "cred": "Foto: Freegiampi · CC BY-SA 2.5"
+  },
+  {
+   "txt": "Quase vinte e seis quilômetros de volta. Até hoje, é a pista mais longa que já recebeu uma corrida do Mundial de Fórmula 1.",
+   "tipo": "numero",
+   "trans": "punch",
+   "valor": 25.8,
+   "casas": 1,
+   "suf": " KM",
+   "rotulo": "A PISTA MAIS LONGA DA HISTÓRIA DA F1",
+   "cred": ""
+  },
+  {
+   "txt": "Eram estradas comuns: subia pelas montanhas, passava por vilarejos e depois descia até o mar, com duas retas enormes de mais de cinco quilômetros cada, uma delas na beira da costa.",
+   "tipo": "foto_contida",
+   "img": "pescara_osm.png",
+   "trans": "wipe",
+   "cred": "Mapa: © colaboradores do OpenStreetMap · CC BY-SA 2.0",
+   "chip": "O CIRCUITO DE PESCARA"
+  },
+  {
+   "txt": "A corrida só aconteceu porque outras provas daquele ano foram canceladas. E foi uma vez só.",
+   "tipo": "foto",
+   "img": "pescara_acerbo2.jpg",
+   "trans": "whip",
+   "cred": "Foto: Freegiampi · CC BY-SA 2.5",
+   "chip": "UMA CORRIDA SÓ",
+   "s0": 1.05,
+   "s1": 1.2
+  },
+  {
+   "txt": "O Stirling Moss venceu com uma Vanwall, e as voltas mais rápidas daquele fim de semana passaram de nove minutos e quarenta segundos.",
+   "tipo": "foto",
+   "img": "vanwall_vw5.jpg",
+   "trans": "flash",
+   "cred": "Foto: John Chapman (Pyrope) · CC BY-SA 3.0",
+   "chip": "VANWALL · VENCEDORA EM 1957",
+   "s0": 1.05,
+   "s1": 1.18
+  },
+  {
+   "txt": "Pra você ter ideia, hoje uma corrida costuma ter mais de cinquenta voltas. Em Pescara, foram só dezoito.",
+   "tipo": "numero",
+   "trans": "punch",
+   "valor": 18,
+   "rotulo": "VOLTAS NA CORRIDA",
+   "sub": "Hoje: mais de 50",
+   "img": "vanwall_1958.jpg",
+   "cred": "Foto: Brian Snelson · CC BY 2.0"
+  },
+  {
+   "txt": "Alguns anos depois, as provas na região acabaram por questões de segurança. E as estradas voltaram a ser só estradas.",
+   "tipo": "foto",
+   "img": "pescara_acerbo1.jpg",
+   "trans": "fade",
+   "cred": "Foto: Freegiampi · CC BY-SA 2.5",
+   "s0": 1.2,
+   "s1": 1.05
+  }
+ ],
+ "pos": 1.8
+}

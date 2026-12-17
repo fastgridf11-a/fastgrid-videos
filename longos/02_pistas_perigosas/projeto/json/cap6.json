@@ -1,0 +1,93 @@
+{
+ "audio": "audio/cap6.mp3",
+ "pre": 1.6,
+ "beats": [
+  {
+   "txt": "Então o que fez a Fórmula 1 sair dessas pistas? Foi uma mudança de mentalidade.",
+   "tipo": "card",
+   "titulo": "O QUE *MUDOU*",
+   "tag": "CAPÍTULO 6",
+   "sub": "Da coragem à segurança",
+   "img": "halo_expo.jpg",
+   "trans": "wipe",
+   "cred": "Foto: Hullian111 · CC BY-SA 4.0"
+  },
+  {
+   "txt": "Até os anos sessenta, morrer fazia parte do esporte, e muita gente achava isso normal.",
+   "tipo": "texto",
+   "titulo": "MORRER FAZIA PARTE DO *ESPORTE*",
+   "sub": "Assim se pensava até os anos 60",
+   "img": "lemans_b.jpg",
+   "trans": "fade",
+   "cred": "Foto: Mike Roberts · CC BY-SA 2.0",
+   "maior": 110
+  },
+  {
+   "txt": "Pilotos como o Jackie Stewart começaram a cobrar o básico: barreira de proteção, médico no autódromo, resgate rápido, cinto de segurança.",
+   "tipo": "texto",
+   "titulo": "COBRAR O *BÁSICO*",
+   "sub": "Barreira · médico no autódromo · resgate rápido · cinto",
+   "img": "f312t_goodwood.jpg",
+   "trans": "whip",
+   "cred": "Foto: Nic Redhead · CC BY-SA 2.0"
+  },
+  {
+   "txt": "As pistas longas demais não tinham como oferecer isso. Por isso elas foram encurtadas ou abandonadas.",
+   "tipo": "texto",
+   "titulo": "ENCURTADAS OU *ABANDONADAS*",
+   "sub": null,
+   "img": "monza_anello13.jpg",
+   "trans": "faixas",
+   "cred": "Foto: Marco Rocchi · CC BY-SA 4.0",
+   "maior": 120
+  },
+  {
+   "txt": "Depois vieram as áreas de escape asfaltadas, as barreiras que absorvem impacto, os carros com célula de sobrevivência e, em dois mil e dezoito, o Halo,",
+   "tipo": "linha",
+   "itens": [
+    [
+     "ESCAPE",
+     "Áreas de escape\nasfaltadas"
+    ],
+    [
+     "BARREIRAS",
+     "Que absorvem\nimpacto"
+    ],
+    [
+     "CÉLULA",
+     "De sobrevivência\nnos carros"
+    ],
+    [
+     "2018",
+     "Chega\no Halo"
+    ]
+   ],
+   "trans": "wipe"
+  },
+  {
+   "txt": "aquela barra em cima do cockpit que muita gente achou feia e que já salvou vidas.",
+   "tipo": "foto",
+   "img": "halo_expo.jpg",
+   "trans": "flash",
+   "cred": "Foto: Hullian111 · CC BY-SA 4.0",
+   "chip": "HALO · DESDE 2018",
+   "s0": 1.3,
+   "s1": 1.45,
+   "fx0": 0.62,
+   "fy0": 0.62,
+   "fx1": 0.68,
+   "fy1": 0.66
+  },
+  {
+   "txt": "Hoje, uma pista precisa de licença da FIA pra receber a Fórmula 1. E nenhuma daquelas pistas antigas, do jeito que eram, passaria nessa vistoria.",
+   "tipo": "texto",
+   "titulo": "LICENÇA DA *FIA*",
+   "sub": "Nenhuma pista antiga passaria na vistoria",
+   "img": "il_2023.jpg",
+   "trans": "punch",
+   "cred": "Foto: Boaventuravinicius · CC BY-SA 4.0",
+   "maior": 150
+  }
+ ],
+ "pos": 1.8
+}

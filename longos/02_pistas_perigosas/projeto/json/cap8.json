@@ -1,0 +1,95 @@
+{
+ "audio": "audio/cap8.mp3",
+ "pre": 0.3,
+ "fade_out": 1.5,
+ "beats": [
+  {
+   "txt": "Nordschleife,",
+   "tipo": "mapa",
+   "npy": "nord.npy",
+   "trans": "wipe",
+   "cred": "Mapa: Pitlane02 · CC BY-SA 3.0 (redesenhado)",
+   "rotulo": "NORDSCHLEIFE",
+   "t_desenho": 1.2
+  },
+  {
+   "txt": "Spa antiga,",
+   "tipo": "mapa",
+   "npy": "spa1950.npy",
+   "trans": "whip",
+   "cred": "Mapa: Jiří Žemlička · domínio público (redesenhado)",
+   "rotulo": "SPA ANTIGA",
+   "t_desenho": 1.0
+  },
+  {
+   "txt": "as curvas de parede de Monza,",
+   "tipo": "mapa_img",
+   "png": "map_monza_10km.png",
+   "rotulo": "MONZA COM O OVAL",
+   "caixa": [
+    800,
+    300,
+    1020,
+    520
+   ],
+   "trans": "whip",
+   "t_desenho": 1.2,
+   "cred": "Mapa: Byggxx · CC BY-SA 3.0"
+  },
+  {
+   "txt": "Pescara,",
+   "tipo": "foto_contida",
+   "img": "pescara_osm.png",
+   "trans": "whip",
+   "cred": "Mapa: © colaboradores do OpenStreetMap · CC BY-SA 2.0"
+  },
+  {
+   "txt": "Interlagos de oito quilômetros.",
+   "tipo": "mapa",
+   "npy": "il1979.npy",
+   "trans": "whip",
+   "cred": "Mapa: Jiří Žemlička · domínio público (redesenhado)",
+   "rotulo": "INTERLAGOS ANTIGA",
+   "t_desenho": 1.4
+  },
+  {
+   "txt": "Cada uma dessas pistas tem uma história de coragem, e também um preço que foi alto demais.",
+   "tipo": "foto",
+   "img": "nord_brunnchen.jpg",
+   "trans": "fade",
+   "cred": "Foto: BedaNo1 · CC BY-SA 3.0",
+   "s0": 1.2,
+   "s1": 1.05
+  },
+  {
+   "txt": "Algumas viraram estrada de novo, outras viraram museu a céu aberto.",
+   "tipo": "foto",
+   "img": "monza_anello1.jpg",
+   "trans": "fade",
+   "cred": "Foto: Marco Rocchi · CC BY-SA 4.0",
+   "s0": 1.05,
+   "s1": 1.2
+  },
+  {
+   "txt": "E agora eu quero saber: se você pudesse trazer uma delas de volta pra Fórmula 1, com toda a segurança de hoje, qual seria? Escreve aí nos comentários.",
+   "tipo": "texto",
+   "titulo": "QUAL PISTA DEVERIA *VOLTAR?*",
+   "sub": "Escreve aí nos comentários",
+   "img": null,
+   "trans": "punch",
+   "cred": "",
+   "maior": 140
+  },
+  {
+   "txt": "Se você curtiu, se inscreve no canal Fast Grid e ativa o sininho, que tem muita história do automobilismo vindo por aí. Valeu, e até o próximo vídeo.",
+   "tipo": "texto",
+   "titulo": "INSCREVA-SE NO *FAST GRID*",
+   "sub": "E ativa o sininho",
+   "img": null,
+   "trans": "faixas",
+   "cred": "",
+   "maior": 100
+  }
+ ],
+ "pos": 2.0
+}

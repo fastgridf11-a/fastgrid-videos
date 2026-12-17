@@ -1,0 +1,86 @@
+{
+ "audio": "audio/cap0.mp3",
+ "pre": 0.3,
+ "fade_in": 0.6,
+ "beats": [
+  {
+   "txt": "Imagina uma pista com quase vinte e três quilômetros de volta. Mais de cento e cinquenta curvas.",
+   "tipo": "mapa",
+   "npy": "nord.npy",
+   "trans": "fade",
+   "cred": "Mapa: Pitlane02 · CC BY-SA 3.0 (redesenhado)",
+   "km": 22.8,
+   "rotulo": "POR VOLTA",
+   "rotulo2": "mais de 150 curvas",
+   "t_desenho": 4.5
+  },
+  {
+   "txt": "Floresta dos dois lados, lombadas que faziam o carro decolar e quase nenhuma área de escape.",
+   "tipo": "foto",
+   "img": "nord_breidscheid.jpg",
+   "trans": "whip",
+   "cred": "Foto: Martin Jakobsen · CC BY 2.0",
+   "s0": 1.05,
+   "s1": 1.18
+  },
+  {
+   "txt": "Agora imagina a Fórmula 1 correndo nela. Isso aconteceu. E não foi só uma vez.",
+   "tipo": "foto",
+   "img": "f312t_goodwood.jpg",
+   "trans": "flash",
+   "cred": "Foto: Nic Redhead · CC BY-SA 2.0",
+   "fx0": 0.4,
+   "fx1": 0.6,
+   "s0": 1.2,
+   "s1": 1.3
+  },
+  {
+   "txt": "Durante décadas, a F1 correu em pistas que hoje seriam simplesmente proibidas. Estradas comuns, curvas inclinadas feito parede, traçados tão longos que o resgate demorava minutos pra chegar.",
+   "tipo": "foto",
+   "img": "monza_anello1.jpg",
+   "trans": "whip",
+   "cred": "Foto: Marco Rocchi · CC BY-SA 4.0",
+   "s0": 1.25,
+   "s1": 1.05
+  },
+  {
+   "txt": "Neste vídeo, a gente vai visitar as pistas mais perigosas da história da Fórmula 1,",
+   "tipo": "foto",
+   "img": "spa_eau1997.jpg",
+   "trans": "punch",
+   "cred": "Foto: Matthead · CC BY-SA 2.5",
+   "titulo": "AS PISTAS MAIS *PERIGOSAS* DA F1",
+   "maior": 124,
+   "y": 720,
+   "s0": 1.45,
+   "s1": 1.55,
+   "fx0": 0.25,
+   "fx1": 0.2,
+   "fy0": 0.75,
+   "fy1": 0.8
+  },
+  {
+   "txt": "entender por que elas saíram do calendário e ver o que sobrou de cada uma.",
+   "tipo": "foto",
+   "img": "monza_anello12.jpg",
+   "trans": "whip",
+   "cred": "Foto: Marco Rocchi · CC BY-SA 4.0",
+   "titulo": "E O QUE *SOBROU* DELAS",
+   "maior": 124,
+   "y": 740,
+   "fx0": 0.4,
+   "fx1": 0.6,
+   "s0": 1.2,
+   "s1": 1.25
+  },
+  {
+   "txt": "E no final, eu quero saber de você: qual delas deveria voltar? Bora.",
+   "tipo": "texto",
+   "titulo": "QUAL DELAS DEVERIA *VOLTAR?*",
+   "sub": "Responde nos comentários",
+   "img": null,
+   "trans": "glitch",
+   "cred": ""
+  }
+ ]
+}

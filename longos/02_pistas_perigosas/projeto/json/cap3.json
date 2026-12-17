@@ -1,0 +1,115 @@
+{
+ "audio": "audio/cap3.mp3",
+ "pre": 1.6,
+ "beats": [
+  {
+   "txt": "Agora imagina uma curva tão inclinada que parece uma parede. Isso existiu na Fórmula 1.",
+   "tipo": "card",
+   "titulo": "CURVAS DE *PAREDE*",
+   "tag": "CAPÍTULO 3",
+   "sub": "Monza 1955–1961 · AVUS 1959",
+   "img": "monza_anello1.jpg",
+   "trans": "wipe",
+   "cred": "Foto: Marco Rocchi · CC BY-SA 4.0"
+  },
+  {
+   "txt": "Em Monza, na Itália, inauguraram em mil novecentos e cinquenta e cinco um oval com curvas altíssimas.",
+   "tipo": "foto",
+   "img": "monza_anello7.jpg",
+   "trans": "whip",
+   "cred": "Foto: Marco Rocchi · CC BY-SA 4.0",
+   "chip": "MONZA · O OVAL DE 1955",
+   "s0": 1.05,
+   "s1": 1.2
+  },
+  {
+   "txt": "E o Grande Prêmio da Itália juntou esse oval com a pista normal, formando um circuito de dez quilômetros. A F1 usou esse traçado quatro vezes: em cinquenta e cinco, cinquenta e seis, sessenta e sessenta e um.",
+   "tipo": "mapa_img",
+   "png": "map_monza_10km.png",
+   "km": 10.0,
+   "rotulo": "PISTA + OVAL",
+   "rotulo2": "1955 · 1956 · 1960 · 1961",
+   "caixa": [
+    800,
+    300,
+    1020,
+    520
+   ],
+   "trans": "punch",
+   "cred": "Mapa: Byggxx · CC BY-SA 3.0"
+  },
+  {
+   "txt": "Os carros passavam chacoalhando nas emendas de concreto, e as suspensões sofriam demais. Em mil novecentos e sessenta, as equipes britânicas boicotaram a corrida por causa da inclinação.",
+   "tipo": "foto",
+   "img": "monza_anello12.jpg",
+   "trans": "wipe",
+   "cred": "Foto: Marco Rocchi · CC BY-SA 4.0",
+   "chip": "1960 · BOICOTE DAS BRITÂNICAS",
+   "s0": 1.2,
+   "s1": 1.05
+  },
+  {
+   "txt": "E em mil novecentos e sessenta e um, um acidente grave, perto da curva Parabólica, matou o piloto Wolfgang von Trips e vários espectadores. A F1 nunca mais usou o oval de Monza.",
+   "tipo": "texto",
+   "titulo": "*1961*",
+   "sub": "O fim do oval na F1",
+   "img": "monza_colombo.jpg",
+   "trans": "glitch",
+   "cred": "Foto: Matteo Colombo · CC BY-SA 4.0",
+   "maior": 220
+  },
+  {
+   "txt": "Na Alemanha, a história foi parecida. A AVUS, em Berlim, era basicamente duas retas de autoestrada, com uma curva inclinada de tijolo numa das pontas.",
+   "tipo": "foto_contida",
+   "img": "avus_nordkurve2.jpg",
+   "trans": "whip",
+   "cred": "Foto: Willy Pragher / Landesarchiv BW · CC BY 4.0",
+   "chip": "AVUS · A CURVA INCLINADA"
+  },
+  {
+   "txt": "A Fórmula 1 correu lá uma única vez, em mil novecentos e cinquenta e nove. E a corrida foi tão estranha que acabou dividida em duas baterias de trinta voltas, porque ninguém sabia se os pneus aguentariam.",
+   "tipo": "numero",
+   "trans": "punch",
+   "valor": 0,
+   "texto": "2 × 30",
+   "rotulo": "VOLTAS, EM DUAS BATERIAS",
+   "sub": "GP da Alemanha · AVUS · 1959",
+   "img": "avus_raenge.jpg",
+   "cred": "Foto: Wolfram Jacob · CC BY 2.0"
+  },
+  {
+   "txt": "Depois de sessenta e um, a Fórmula 1 abandonou as curvas inclinadas, e só voltou a ter uma em dois mil, em Indianápolis.",
+   "tipo": "linha",
+   "itens": [
+    [
+     "1955",
+     "Monza ganha\no oval"
+    ],
+    [
+     "1959",
+     "AVUS:\nGP único"
+    ],
+    [
+     "1961",
+     "Fim das curvas\ninclinadas"
+    ],
+    [
+     "2000",
+     "Volta em\nIndianápolis"
+    ]
+   ],
+   "trans": "faixas"
+  },
+  {
+   "txt": "O mais curioso: a inclinação de Monza ainda está lá. Abandonada, rachada, tomada pelo mato, do lado da pista onde a F1 corre até hoje.",
+   "tipo": "foto",
+   "img": "monza_anello13.jpg",
+   "trans": "fade",
+   "cred": "Foto: Marco Rocchi · CC BY-SA 4.0",
+   "chip": "MONZA HOJE",
+   "s0": 1.05,
+   "s1": 1.22
+  }
+ ],
+ "pos": 1.8
+}
