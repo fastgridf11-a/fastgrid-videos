@@ -15,3 +15,13 @@ Todos os 5 itens são reais, desta semana e com selo certo. Dois ajustes de text
 Sem trecho copiado, sem saúde/acidente, sem difamação. Narração com 128 palavras.
 
 Fontes conferidas pelo verificador: formula1.com, aljazeera.com, businesstoday.in, gpblog.com, planetf1.com, crash.net, thestar.com.my, flashscore.co.uk, mclaren.com, racer.com, autosport.com, sports.yahoo.com, motogp.com.
+
+# Verificação do vídeo — videos/2026-12-17_boatos.mp4
+
+## Rodada 1 — APROVADO
+- Duração 48,33 s (1080x1920, 30 fps); áudio termina em fade, nada cortado.
+- Trocas de tela em 3,67 / 12,33 / 22,87 / 31,50 / 38,13 / 45,40 s, todas dentro das pausas da narração; cada bloco começa a ser falado logo após a troca (conferido com transcrição).
+- Transcrição bate com a narração aprovada palavra por palavra.
+- Textos de tela iguais à tabela do roteiro; selos certos (CONFIRMADO 1 e 4, BOATO 2 e 5, OPINIÃO 3); acentos e português corretos.
+- Final com "COMENTA AÍ" e "Segue o @fast_grid pra não perder nada!". Legenda idêntica à aprovada.
+- Observações sem correção: "Segue o @fast_grid" fica ~1,8 s na tela; fileira de selos da abertura levemente deslocada à direita.
