@@ -208,5 +208,26 @@
     "data_hora": "2026-12-16T19:01:41-03:00",
     "status": "publicado",
     "media_id": "17889597501513628"
+  },
+  {
+    "arquivo": "2026-12-17_boatos.mp4",
+    "rede": "tiktok",
+    "data_hora": "2026-12-17T21:00:00-03:00",
+    "status": "agendado (Buffer)",
+    "media_id": "6b2400fc695db352ad7def4d"
+  },
+  {
+    "arquivo": "2026-12-17_boatos.mp4",
+    "rede": "youtube",
+    "data_hora": "2026-12-17T12:34:00-03:00",
+    "status": "nao_agendado: limite do Buffer de 1 Short por dia no YouTube (vaga de hoje ocupada pelo Grupo B às 17h)",
+    "media_id": null
+  },
+  {
+    "arquivo": "2026-12-17_boatos.mp4",
+    "rede": "instagram",
+    "data_hora": "2026-12-17T21:00:00-03:00",
+    "status": "pendente: publicação às 21h por lembrete nesta sessão",
+    "media_id": null
   }
 ]
