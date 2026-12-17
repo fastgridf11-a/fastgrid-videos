@@ -337,6 +337,24 @@
       ],
       "media_id": "18118698194160762",
       "verificador": "aprovado"
+    },
+    {
+      "data": "2026-12-17",
+      "data_hora": "2026-12-17 20:25 BRT",
+      "tipo": "urgente",
+      "status": "publicada",
+      "pasta": "noticias/posts/2026-12-17-20h_urgente",
+      "titulo": "Raúl Fernández é o substituto de Márquez na Ducati",
+      "titulos": [
+        "Raúl Fernández é o substituto de Márquez na Ducati"
+      ],
+      "fontes": [
+        "https://www.motogp.com/en/news/2026/12/17/raul-fernandez-to-be-pedro-acostas-teammate-at-the-ducati-lenovo-team-for-the-2027-and-2028-seasons/1271541",
+        "https://www.crash.net/motogp/news/1112344/1/raul-fernandez-officially-replaces-marc-marquez-ducati",
+        "https://www.motorsportweek.com/2026/12/17/breaking-raul-fernandez-replaces-marc-marquez-at-ducati/"
+      ],
+      "media_id": "18125360941963027",
+      "verificador": "aprovado"
     }
   ],
   "pendentes": []
