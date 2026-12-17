@@ -1,0 +1,12 @@
+{
+  "tipo": "urgente",
+  "pasta": "noticias/posts/2026-12-17-20h_urgente",
+  "noticias": [
+    {
+      "categoria": "MotoGP",
+      "titulo": "Raúl Fernández é o substituto de Márquez na Ducati",
+      "resumo": "A Ducati confirmou o espanhol na equipe de fábrica por duas temporadas, a partir de 2027. Ele deixa a Trackhouse e terá Pedro Acosta como companheiro, na vaga aberta pela aposentadoria de Marc Márquez.",
+      "fonte": "Ducati / Crash.net / Motorsport Week"
+    }
+  ]
+}
