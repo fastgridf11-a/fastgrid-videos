@@ -212,9 +212,10 @@
   {
     "arquivo": "2026-12-17_boatos.mp4",
     "rede": "tiktok",
-    "data_hora": "2026-12-17T21:00:00-03:00",
-    "status": "agendado (Buffer)",
-    "media_id": "6b2400fc695db352ad7def4d"
+    "data_hora": "2026-12-17T21:01:37-03:00",
+    "status": "publicado (Buffer)",
+    "media_id": "6b2400fc695db352ad7def4d",
+    "link": "https://tiktok.com/@_fastgrid/video/7720427211169205556"
   },
   {
     "arquivo": "2026-12-17_boatos.mp4",
@@ -226,9 +227,9 @@
   {
     "arquivo": "2026-12-17_boatos.mp4",
     "rede": "instagram",
-    "data_hora": "2026-12-17T21:00:00-03:00",
-    "status": "pendente: publicação às 21h por lembrete nesta sessão",
-    "media_id": null
+    "data_hora": "2026-12-17T21:01:52-03:00",
+    "status": "publicado",
+    "media_id": "18120569018590829"
   },
   {
     "arquivo": "2026-12-17_outras_rally_grupo_b.mp4",
