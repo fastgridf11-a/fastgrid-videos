@@ -1,0 +1,15 @@
+{
+  "tipo": "semanal",
+  "pasta": "noticias/posts/2026-12-21_semanal",
+  "periodo": "15 a 20 de dezembro",
+  "gancho": "A Ferrari perdeu mais um: agora foi o chefe de engenharia",
+  "noticias": [
+    {"categoria": "F1", "titulo": "Depois de Vasseur, Togninalli também deixa a Ferrari", "resumo": "Quatro dias após a saída do chefe, a Ferrari anunciou o fim da parceria com Matteo Togninalli, responsável pela engenharia de pista. Ele estava em Maranello desde 2008. O time não indicou substituto.", "fonte": "Formula1.com / RACER"},
+    {"categoria": "MotoGP", "titulo": "Raúl Fernández é o substituto de Márquez na Ducati", "resumo": "A Ducati confirmou o espanhol por dois anos, a partir de 2027, ao lado de Pedro Acosta. Vencedor em Silverstone e Valência em 2026, ele deixa a Trackhouse Aprilia.", "fonte": "Crash.net / The Race"},
+    {"categoria": "F1", "titulo": "Ferrari marca o lançamento do SF-27 para 17 de fevereiro", "resumo": "O carro de 2027 será apresentado em Maranello, um dia antes do evento de lançamento da temporada em Milão. Até a escolha do novo chefe, o CEO Benedetto Vigna comanda a equipe.", "fonte": "PlanetF1 / Speedcafe"},
+    {"categoria": "Indy", "titulo": "Campeão da F2, Alex Dunne vai para a Dale Coyne", "resumo": "O irlandês de 21 anos fará a temporada 2027 da Indy pela Dale Coyne. O companheiro será Nikita Johnson, atual campeão da Indy NXT.", "fonte": "RACER / IndyCar.com"},
+    {"categoria": "F1", "titulo": "Cadillac abre fábrica para o seu motor V8 de 2030", "resumo": "A GM inaugurou na Carolina do Norte uma base dedicada à unidade de potência própria da Cadillac. Até lá, a equipe segue usando motores Ferrari.", "fonte": "Motorsport Week / GPFans"},
+    {"categoria": "F1", "titulo": "Ex-piloto Adrian Sutil vai a julgamento por fraude milionária", "resumo": "O alemão, que fez 128 GPs, responde por fraude e apropriação indébita num esquema com carros de luxo de pelo menos 48 milhões de euros. Pode pegar até seis anos de prisão. O julgamento segue em janeiro.", "fonte": "RacingNews365 / GPFans"},
+    {"categoria": "Indy", "titulo": "Juncos deixa a equipe que fundou e time vira Hollinger", "resumo": "Ricardo Juncos passou sua parte a Brad Hollinger, que assume o controle total. A equipe passa a se chamar Hollinger Motorsport em 2027 e vai mostrar a nova pintura nas próximas semanas.", "fonte": "IndyCar.com / RACER"}
+  ]
+}
