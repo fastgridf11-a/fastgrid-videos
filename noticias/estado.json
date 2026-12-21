@@ -374,6 +374,37 @@
       ],
       "media_id": "17971117223984368",
       "verificador": "aprovado"
+    },
+    {
+      "data": "2026-12-21",
+      "tipo": "semanal",
+      "pasta": "noticias/posts/2026-12-21_semanal",
+      "media_id": "18104142119410737",
+      "titulos": [
+        "Depois de Vasseur, Togninalli também deixa a Ferrari",
+        "Raúl Fernández é o substituto de Márquez na Ducati",
+        "Ferrari marca o lançamento do SF-27 para 17 de fevereiro",
+        "Campeão da F2, Alex Dunne vai para a Dale Coyne",
+        "Cadillac abre fábrica para o seu motor V8 de 2030",
+        "Ex-piloto Adrian Sutil vai a julgamento por fraude milionária",
+        "Juncos deixa a equipe que fundou e time vira Hollinger"
+      ],
+      "fontes": [
+        "https://formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf",
+        "https://racer.com/2026/12/18/more-changes-ahead-for-ferrari-as-track-engineering-chief-exits",
+        "https://www.crash.net/motogp/news/1112344/1/raul-fernandez-officially-replaces-marc-marquez-ducati",
+        "https://www.the-race.com/motogp/fernandez-replaces-marquez-in-ducati-motogp-line-up.md",
+        "https://www.planetf1.com/news/ferrari-f1-2027-car-name-launch-date",
+        "https://speedcafe.com/f1-news-2026-ferrari-launch-date-2027-car-when-where-name-title-details/",
+        "https://racer.com/2026/12/16/f2-champion-dunne-confirmed-at-dcr-for-2027-indycar-season",
+        "https://www.indycar.com/news/2026/12/12-16-dcr-news",
+        "https://www.motorsportweek.com/2026/12/19/cadillac-opens-dedicated-power-unit-facility-ahead-of-2030-debut/",
+        "https://www.gpfans.com/en/f1-news/1094462/cadillac-f1-team-confirms-world-class-power-unit-plans-new-state-of-the-art-facility-opens-usa/",
+        "https://racingnews365.com/former-f1-driver-facing-lengthy-prison-sentence-in-major-fraud-case",
+        "https://www.gpfans.com/en/f1-news/1094381/f1-adrian-sutil-48m-luxury-cars-stuttgart-trial-day-one/",
+        "https://indycar.com/news/2026/12/12-18-jhr-news",
+        "https://racer.com/2026/12/18/juncos-exits-jhr-team-rebranded-as-hollinger-racing"
+      ]
     }
   ],
   "pendentes": []
