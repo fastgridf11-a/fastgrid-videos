@@ -405,6 +405,25 @@
         "https://indycar.com/news/2026/12/12-18-jhr-news",
         "https://racer.com/2026/12/18/juncos-exits-jhr-team-rebranded-as-hollinger-racing"
       ]
+    },
+    {
+      "data": "2026-12-23",
+      "data_hora": "2026-12-23 20:25 BRT",
+      "tipo": "urgente",
+      "status": "publicada",
+      "pasta": "noticias/posts/2026-12-23-20h_urgente",
+      "titulo": "Campeão da Moto2, Manu González sobe para a MotoGP",
+      "titulos": [
+        "Campeão da Moto2, Manu González sobe para a MotoGP"
+      ],
+      "fontes": [
+        "https://sports.yahoo.com/general/articles/trackhouse-signs-moto2-champion-manu-152812056.html",
+        "https://www.motor.es/noticias/manu-gonzalez-fichaje-oficial-trackhouse-motogp-2027-2026118491.html",
+        "https://www.gpone.com/en/2026/12/23/motogp/official-gonzalez-joins-motogp-with-trackhouse-aprilia.html",
+        "https://www.crash.net/motogp/news/1112316/1/trackhouse-announces-manu-gonzalez-raul-fernandezs-motogp-replacement"
+      ],
+      "media_id": "18123780715801857",
+      "verificador": "aprovado"
     }
   ],
   "pendentes": []
