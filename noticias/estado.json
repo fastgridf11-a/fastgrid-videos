@@ -424,6 +424,20 @@
       ],
       "media_id": "18123780715801857",
       "verificador": "aprovado"
+    },
+    {
+      "data_hora": "2026-12-25 20:25 BRT",
+      "titulo": "Cesar Ramos troca de equipe na Stock Car para 2027",
+      "fontes": [
+        "https://glp4.com/noticia/cesar-ramos-anuncia-saida-da-mercado-livre-racing-e-vai-correr-pela-crown-em-2027",
+        "https://www.terra.com.br/diversao/gente/mudancas-pra-2027-cesar-ramos-anuncia-novidades-na-carreira-e-recebe-recado-de-virginia,4d62bbc7c2364e6c689ace3e0d046db1lqr5krhc.html",
+        "https://www.pagina1.com.br/noticia/cesar-ramos-muda-de-equipe-na-stock-car-para-2027-e-ganha-apoio-de-virginia"
+      ],
+      "pasta": "noticias/posts/2026-12-25-20h_urgente",
+      "tipo": "urgente",
+      "status": "publicada",
+      "media_id": "18122794615801523",
+      "verificador": "aprovado"
     }
   ],
   "pendentes": []
