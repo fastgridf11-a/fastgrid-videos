@@ -438,6 +438,34 @@
       "status": "publicada",
       "media_id": "18122794615801523",
       "verificador": "aprovado"
+    },
+    {
+      "data": "2026-12-28",
+      "tipo": "semanal",
+      "status": "publicada",
+      "pasta": "noticias/posts/2026-12-28_semanal",
+      "titulos": [
+        "Campeão, Antonelli abre mão do nº 1 e segue com o 12",
+        "Andy Cowell deixa a Aston Martin no fim do ano",
+        "Campeão da Moto2, Manu González sobe para a MotoGP",
+        "Especulação: Ferrari deve adiar a escolha do novo chefe",
+        "Nolan Siegel vai para a Hollinger e fecha o grid 2027",
+        "Alpine passa a se chamar Gucci Racing Alpine em 2027"
+      ],
+      "fontes": [
+        "https://motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/",
+        "https://racingnews365.com/f1-team-name-change-confirmed-by-official-fia-entry-list-for-2027",
+        "https://formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
+        "https://www.the-race.com/formula-1/another-aston-martin-f1-reshuffle-ex-ceo-andy-cowell-leaves.md",
+        "https://www.motogp.com/en/news/latest-news",
+        "https://www.crash.net/motogp/news/1112316/1/trackhouse-announces-manu-gonzalez-raul-fernandezs-motogp-replacement",
+        "https://es.motorsport.com/f1/news/conflicto-ferrari-futuro-jefe-equipo/10884597/",
+        "https://www.gpfans.com/en/f1-news/1094564/f1-ferrari-massimo-rivola-no-meeting-phone-john-elkann-benedetto-vigna/",
+        "https://indycar.com/news/2026/12/12-22-siegel-hollinger-news",
+        "https://racer.com/2026/12/22/indycar-field-set-as-silly-season-ends-before-christmas",
+        "https://africa.espn.com/f1/story/_/id/48890560/gucci-racing-alpine-f1-team-fashion-giant-joins-grid-title-sponsor-2027"
+      ],
+      "media_id": "17883515502565781"
     }
   ],
   "pendentes": []
