@@ -1,0 +1,14 @@
+{
+  "tipo": "semanal",
+  "pasta": "noticias/posts/2026-12-28_semanal",
+  "periodo": "21 a 27 de dezembro",
+  "gancho": "O campeão Antonelli recusou o número 1",
+  "noticias": [
+    {"categoria": "F1", "titulo": "Campeão, Antonelli abre mão do nº 1 e segue com o 12", "resumo": "A lista oficial da FIA para 2027 saiu sem o número 1 no grid. Norris volta ao 4, e as 11 equipes mantêm as mesmas duplas de pilotos do fim de 2026.", "fonte": "Motorsport.com / RacingNews365"},
+    {"categoria": "F1", "titulo": "Andy Cowell deixa a Aston Martin no fim do ano", "resumo": "O ex-chefe sai depois de um 2026 difícil, com o time em 10º. Para trabalhar com a Honda, chega David George como diretor técnico de unidade de potência. Wheatley assume como chefe em janeiro.", "fonte": "Formula1.com / The Race"},
+    {"categoria": "MotoGP", "titulo": "Campeão da Moto2, Manu González sobe para a MotoGP", "resumo": "A Trackhouse confirmou o espanhol para 2027, na vaga de Raúl Fernández, que foi para a Ducati. Ele fará dupla com Enea Bastianini na Aprilia.", "fonte": "MotoGP.com / Crash.net"},
+    {"categoria": "F1", "titulo": "Especulação: Ferrari deve adiar a escolha do novo chefe", "resumo": "Sem anúncio oficial, a imprensa aponta Horner e Massimo Rivola como opções, e a decisão pode ficar para janeiro. Até lá, o CEO Benedetto Vigna comanda a equipe.", "fonte": "Motorsport.com / GPFans"},
+    {"categoria": "Indy", "titulo": "Nolan Siegel vai para a Hollinger e fecha o grid 2027", "resumo": "O americano será companheiro de Rinus VeeKay na equipe que era Juncos Hollinger. Com o anúncio, as 25 vagas da Indy para 2027 estão preenchidas antes do Natal.", "fonte": "IndyCar.com / RACER"},
+    {"categoria": "F1", "titulo": "Alpine passa a se chamar Gucci Racing Alpine em 2027", "resumo": "A grife italiana é a nova patrocinadora principal no lugar da BWT, e o nome já aparece na lista oficial da FIA. Agora só a Cadillac não tem patrocinador no nome.", "fonte": "RacingNews365 / ESPN"}
+  ]
+}
